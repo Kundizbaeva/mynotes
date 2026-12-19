@@ -1,6 +1,7 @@
 package com.ai.mynotes
 
 import android.R.attr.onClick
+import android.graphics.Color
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -60,6 +61,7 @@ import androidx.navigation.toRoute
 import coil3.Image
 import coil3.compose.AsyncImage
 import kotlinx.serialization.Serializable
+import java.lang.reflect.Modifier
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
